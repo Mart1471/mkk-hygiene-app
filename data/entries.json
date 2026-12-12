@@ -1,8 +1,38 @@
 {
-  "generated_at": "2026-12-11T09:14:13+00:00",
+  "generated_at": "2026-12-12T05:51:34+00:00",
   "source": "https://verbraucherfenster.hessen.de/ernaehrung/sichere-lebensmittel/veroeffentlichung-maengel-lfgb",
   "authority": "Main-Kinzig-Kreis",
   "entries": [
+    {
+      "id": "7671",
+      "url": "https://verbraucherfenster.hessen.de/ernaehrung/sichere-lebensmittel/veroeffentlichung-maengel-lfgb/maengel/mangel/view/7671/sAg5T3E/verbraucherfenster.frontend_display_maengel_controller_display/Mangel?page=0&displayFirst=list_first",
+      "name": "Balkan Bäckerei",
+      "street": "Bruchköbeler Landstr. 58",
+      "postal_code": "63452",
+      "city": "Hanau",
+      "authority": "Main-Kinzig-Kreis",
+      "detected_date": "",
+      "published_date": "",
+      "summary": "Es wurden in mehreren Betriebsbereichen zum Teil erhebliche Mängel in der Betriebshygiene und im Umgang mit Lebensmitteln festgestellt und dokumentiert. Insbesondere waren Ausrüstungsgegenstände mit Lebensmittelkontakt, darunter Edelstahlschüsseln und Vierkantreiben, nicht ordnungsgemäß gereinigt. Darüber hinaus wurde geriebener Käse bei der Lagerung nicht ausreichend vor einer Kontamination geschützt. Viele Kühlgeräte, in denen Lebensmittel gelagert wurden, waren zudem mit augenscheinlichem Schimmel übersehen. Insgesamt war keine gute Lebensmittelhygiene gewährleistet. Zum Zeitpunkt der Nachkontrolle am 16.11.2026 waren die Mängel behoben.",
+      "resolved": true,
+      "first_seen": "2026-12-12T05:51:34+00:00",
+      "last_seen": "2026-12-12T05:51:34+00:00"
+    },
+    {
+      "id": "7668",
+      "url": "https://verbraucherfenster.hessen.de/ernaehrung/sichere-lebensmittel/veroeffentlichung-maengel-lfgb/maengel/mangel/view/7668/sAg5T3E/verbraucherfenster.frontend_display_maengel_controller_display/Mangel?page=0&displayFirst=list_first",
+      "name": "BALKAN Bäckerei",
+      "street": "Freigerichtstraße 13",
+      "postal_code": "63450",
+      "city": "Hanau",
+      "authority": "Main-Kinzig-Kreis",
+      "detected_date": "",
+      "published_date": "",
+      "summary": "Es wurden in mehreren Betriebsbereichen zum Teil erhebliche Mängel in der Betriebshygiene und im Umgang mit Lebensmitteln festgestellt und dokumentiert. Insbesondere waren Ausrüstungsgegenstände mit Lebensmittelkontakt, darunter die Ablageschienen des Wärmeschranks und der Holzschieber, nicht ordnungsgemäß gereinigt. Darüber hinaus wurde unter anderem Thunfisch und Peperoni bei der Lagerung nicht ausreichend vor einer Kontamination geschützt. Zudem wurde in der Bäckerei eine nicht unerhebliche Menge an toten Kornkäfern festgestellt. Insgesamt war keine gute Lebensmittelhygiene gewährleistet.",
+      "resolved": false,
+      "first_seen": "2026-12-12T05:51:34+00:00",
+      "last_seen": "2026-12-12T05:51:34+00:00"
+    },
     {
       "id": "7619",
       "url": "https://verbraucherfenster.hessen.de/ernaehrung/sichere-lebensmittel/veroeffentlichung-maengel-lfgb/maengel/mangel/view/7619/sAg5T3E/verbraucherfenster.frontend_display_maengel_controller_display/Mangel?page=1&displayFirst=list_first",
@@ -16,7 +46,7 @@
       "summary": "Es wurden in mehreren Betriebsbereichen zum Teil erhebliche Mängel in der Betriebshygiene und im Umgang mit Lebensmitteln festgestellt und dokumentiert. Insbesondere waren mehrere Gegenstände wie der Fleischklopfer und Schneidebretter nicht ordnungsgemäß gereinigt. Zudem wurden Muscheln gelagert, die bereits ein überschrittenes Verbrauchsdatum aufwiesen und im Lagerraum der Küche wurde Schadnagerkot auf dem Fußboden vorgefunden. Insgesamt war keine gute Lebensmittelhygiene gewährleistet. Die Mängel wurden inzwischen beseitigt.",
       "resolved": true,
       "first_seen": "2026-12-09T20:51:58+00:00",
-      "last_seen": "2026-12-11T09:14:13+00:00"
+      "last_seen": "2026-12-12T05:51:34+00:00"
     },
     {
       "id": "7616",
@@ -31,7 +61,7 @@
       "summary": "Es wurden in mehreren Betriebsbereichen zum Teil erhebliche Mängel in der Betriebshygiene und im Umgang mit Lebensmitteln festgestellt und dokumentiert. Insbesondere waren zahlreiche Gegenstände und Ausrüstungen (Pfannen, Pizzamesser, Lebensmittelbehälter etc.) mit erheblichen, teilweise verkrusteten Lebensmittelresten verunreinigt. Darüber hinaus wurden Schimmelbildung und Verschmutzungen in den Kühlbereichen festgestellt, in denen Lebensmittel gelagert wurden. Insgesamt war keine gute Lebensmittelhygiene gewährleistet. Die Mängel wurden inzwischen behoben.",
       "resolved": true,
       "first_seen": "2026-12-09T20:51:58+00:00",
-      "last_seen": "2026-12-11T09:14:13+00:00"
+      "last_seen": "2026-12-12T05:51:34+00:00"
     },
     {
       "id": "7529",
@@ -46,7 +76,7 @@
       "summary": "Es wurde insbesondere im Betriebsbereich der Theke wiederholte Mängel hinsichtlich der Betriebshygiene sowie des Umgangs mit Lebensmitteln festgestellt und dokumentiert. Insbesondere befand sich die Kühltheke, in der belegte Brötchen gelagert wurden, in einem unhygienischen Zustand. Im Bereich des Kühlgeräts, des Lüfters und der Unterseite des Innenbodens waren augenscheinlich erhebliche Schimmelbildungen festzustellen. Die Mängel wurden inzwischen behoben.",
       "resolved": true,
       "first_seen": "2026-12-08T18:17:28+00:00",
-      "last_seen": "2026-12-11T09:14:13+00:00"
+      "last_seen": "2026-12-12T05:51:34+00:00"
     },
     {
       "id": "7475",
@@ -61,7 +91,7 @@
       "summary": "Es wurden in mehreren Betriebsbereichen wiederholte und zum Teil erhebliche Mängel in der Betriebshygiene und im Umgang mit Lebensmitteln festgestellt und dokumentiert. So wurde „Hähnchenfleisch geschnitten vom Buffet auf Eis“ in den Verkehr gebracht, welches wegen hochgradigen Abweichungen in der sensorischen Beschaffenheit in Verbindung mit erhöhten Keimgehalten als verdorben, inakzeptabel kontaminiert und zum Verzehr durch Menschen ungeeignet eingestuft wurde. Des Weiteren waren in verschiedenen Bereichen Gegenstände und Ausrüstungen, mit denen Lebensmittel in Berührung kommen, nicht ordnungsgemäß gereinigt. In mehreren Betriebsbereichen war keine gute Lebensmittelhygiene und kein ausreichender Reinigungszustand gewährleistet. Zudem wurden am Buffet mehrere leicht verderbliche Lebensmittel bei einer nicht angemessenen Temperatur vorrätig gehalten und dadurch die Kühlkette unterbrochen. Die Mängel waren zum Zeitpunkt der Nachkontrolle am 16.09.2026 teilweise behoben.",
       "resolved": true,
       "first_seen": "2026-12-08T18:17:28+00:00",
-      "last_seen": "2026-12-11T09:14:13+00:00"
+      "last_seen": "2026-12-12T05:51:34+00:00"
     },
     {
       "id": "7644",
@@ -76,11 +106,11 @@
       "summary": "Die beanstandeten Mängel sind mittlerweile behoben. In mehreren Betriebsbereichen wurden zum Teil erhebliche Mängel in der Betriebshygiene vorgefunden. Insbesondere wurde in der Küche Schadnagerkot vorgefunden.",
       "resolved": true,
       "first_seen": "2026-12-08T01:57:41+00:00",
-      "last_seen": "2026-12-11T09:14:13+00:00"
+      "last_seen": "2026-12-12T05:51:34+00:00"
     },
     {
       "id": "7155",
-      "url": "https://verbraucherfenster.hessen.de/ernaehrung/sichere-lebensmittel/veroeffentlichung-maengel-lfgb/maengel/mangel/view/7155/sAg5T3E/verbraucherfenster.frontend_display_maengel_controller_display/Mangel?page=15&displayFirst=list_first",
+      "url": "https://verbraucherfenster.hessen.de/ernaehrung/sichere-lebensmittel/veroeffentlichung-maengel-lfgb/maengel/mangel/view/7155/sAg5T3E/verbraucherfenster.frontend_display_maengel_controller_display/Mangel?page=16&displayFirst=list_first",
       "name": "Kaufland Vertrieb 292 GmbH & Co. KG",
       "street": "Weißkirchenweg 11",
       "postal_code": "63571",
@@ -91,37 +121,7 @@
       "summary": "Es wurden im Verkaufsraum sowie in der Obst- und Gemüseabteilung erhebliche Mängel im Umgang mit kühlungsbedürftigen Lebensmitteln festgestellt und dokumentiert. Mehrere Milchprodukte (u. a. Joghurt, Kefir und Ayran), vorverpacktes rohes bzw. mariniertes Geflügelfleisch sowie kühlungsbedürftige Fertigprodukte (verzehrsfertiger Keksteig zum Löffeln, Käsekuchen-Snack) wurden bei einer Temperatur aufbewahrt und in den Verkehr gebracht, die einer Gesundheitsgefährdung Vorschub leisten konnte. Zum Zeitpunkt der Nachkontrolle am 15.07.2026 waren die Mängel behoben.",
       "resolved": true,
       "first_seen": "2026-12-08T01:57:41+00:00",
-      "last_seen": "2026-12-11T09:14:13+00:00"
-    },
-    {
-      "id": "7328",
-      "url": "https://verbraucherfenster.hessen.de/ernaehrung/sichere-lebensmittel/veroeffentlichung-maengel-lfgb/maengel/mangel/view/7328/sAg5T3E/verbraucherfenster.frontend_display_maengel_controller_display/Mangel?page=9&displayFirst=list_first",
-      "name": "Asian Vietnam Japan",
-      "street": "Rathausstr. 18",
-      "postal_code": "63579",
-      "city": "Freigericht",
-      "authority": "Main-Kinzig-Kreis",
-      "detected_date": "",
-      "published_date": "",
-      "summary": "Es wurden in mehreren Betriebsbereichen wiederholte und zum Teil erhebliche Mängel in der Betriebshygiene und im Umgang mit Lebensmitteln festgestellt und dokumentiert. Insbesondere waren eine Vielzahl an Bedarfsgegenstände mit Lebensmittelkontakt verunreinigt. Insgesamt war keine gute Lebensmittelhygiene gewährleistet. Die Mängel wurden zwischenzeitlich teilweise behoben.",
-      "resolved": true,
-      "first_seen": "2026-12-05T20:27:26+00:00",
-      "last_seen": "2026-12-11T09:14:13+00:00"
-    },
-    {
-      "id": "6837",
-      "url": "https://verbraucherfenster.hessen.de/ernaehrung/sichere-lebensmittel/veroeffentlichung-maengel-lfgb/maengel/mangel/view/6837/sAg5T3E/verbraucherfenster.frontend_display_maengel_controller_display/Mangel?page=26&displayFirst=list_first",
-      "name": "Metzgerei Matthias Kemmler",
-      "street": "Feldstraße 9",
-      "postal_code": "61137",
-      "city": "Schöneck",
-      "authority": "Main-Kinzig-Kreis",
-      "detected_date": "",
-      "published_date": "",
-      "summary": "Es wurden in mehreren Betriebsbereichen zum Teil erhebliche Mängel in der Betriebshygiene und im Umgang mit Lebensmitteln festgestellt und dokumentiert. Insbesondere war das Fleisch- und Wurstkühlhaus, in dem sich unter anderem auch unverpackte Lebensmittel befanden, in einem sehr schlechten Hygienezustand. Die festgestellten Mängel wurden behoben.",
-      "resolved": true,
-      "first_seen": "2026-12-04T20:47:21+00:00",
-      "last_seen": "2026-12-11T09:14:13+00:00"
+      "last_seen": "2026-12-12T05:51:34+00:00"
     },
     {
       "id": "7018",
@@ -136,7 +136,7 @@
       "summary": "Es wurden in mehreren Betriebsbereichen zum Teil erhebliche Mängel in der Betriebshygiene und im Umgang mit Lebensmitteln festgestellt und dokumentiert. Insbesondere wurde im Bereich der Küche ein erheblicher Befall mit Küchenschaben festgestellt. Zum Zeitpunkt der Nachkontrolle am 11.06.2026 wurden nur noch vereinzelt lebende Schaben vorgefunden.",
       "resolved": false,
       "first_seen": "2026-11-27T21:13:46+00:00",
-      "last_seen": "2026-12-11T09:14:13+00:00"
+      "last_seen": "2026-12-12T05:51:34+00:00"
     },
     {
       "id": "6920",
@@ -151,7 +151,7 @@
       "summary": "Es wurden in mehreren Betriebsbereichen zum Teil erhebliche Mängel in der Betriebshygiene und im Umgang mit Lebensmitteln festgestellt und dokumentiert. Insbesondere wurden vorrätig gehaltene Rohstoffe und Zutaten nicht vor Kontamination geschützt. Es wurden Gegenstände und Ausrüstungen, mit denen Lebensmittel in Berührung kommen, nicht ordnungsgemäß gereinigt.",
       "resolved": false,
       "first_seen": "2026-11-27T21:13:46+00:00",
-      "last_seen": "2026-12-11T09:14:13+00:00"
+      "last_seen": "2026-12-12T05:51:34+00:00"
     },
     {
       "id": "7149",
@@ -166,7 +166,7 @@
       "summary": "In mehreren Betriebsbereichen wurden wiederholte und zum Teil erhebliche Mängel in der Betriebshygiene und im Umgang mit Lebensmitteln festgestellt. Die Mängel sind teilweise behoben.",
       "resolved": true,
       "first_seen": "2026-11-27T21:13:46+00:00",
-      "last_seen": "2026-12-11T09:14:13+00:00"
+      "last_seen": "2026-12-12T05:51:34+00:00"
     },
     {
       "id": "7589",
@@ -181,11 +181,11 @@
       "summary": "Es wurden in mehreren Betriebsbereichen wiederholt und teilweise erhebliche Mängel in der Betriebshygiene und im Umgang mit Lebensmitteln festgestellt und dokumentiert. Insbesondere waren Bedarfsgegenstände nicht ordnungsgemäß gereinigt. Dies betraf unter anderem die Messerscheiben des Kutters, die Einsätze und den Einwurfschacht des Fleischwolfs und darüber hinaus auch Siebe und GN-Behälter. Zudem wurden im Kühlraum Wurstwaren mit augenscheinlicher Schimmelbildung gelagert. Insgesamt war keine gute Lebensmittelhygiene gewährleistet. Zum Zeitpunkt der Nachkontrolle am 12.10.2026 waren die Mängel behoben.",
       "resolved": true,
       "first_seen": "2026-11-27T21:13:46+00:00",
-      "last_seen": "2026-12-11T09:14:13+00:00"
+      "last_seen": "2026-12-12T05:51:34+00:00"
     },
     {
       "id": "7152",
-      "url": "https://verbraucherfenster.hessen.de/ernaehrung/sichere-lebensmittel/veroeffentlichung-maengel-lfgb/maengel/mangel/view/7152/sAg5T3E/verbraucherfenster.frontend_display_maengel_controller_display/Mangel?page=15&displayFirst=list_first",
+      "url": "https://verbraucherfenster.hessen.de/ernaehrung/sichere-lebensmittel/veroeffentlichung-maengel-lfgb/maengel/mangel/view/7152/sAg5T3E/verbraucherfenster.frontend_display_maengel_controller_display/Mangel?page=16&displayFirst=list_first",
       "name": "Bäckerei Philippi",
       "street": "Bahnhofstr. 4",
       "postal_code": "61130",
@@ -196,7 +196,7 @@
       "summary": "In mehreren Betriebsbereichen wurden wiederholte und zum Teil erhebliche Mängel in der Betriebshygiene und im Umgang mit Lebensmitteln festgestellt.",
       "resolved": false,
       "first_seen": "2026-11-27T21:13:46+00:00",
-      "last_seen": "2026-12-11T09:14:13+00:00"
+      "last_seen": "2026-12-12T05:51:34+00:00"
     },
     {
       "id": "7015",
@@ -211,7 +211,7 @@
       "summary": "Es wurden in mehreren Betriebsbereichen wiederholte und zum Teil erhebliche Mängel in der Betriebshygiene und im Umgang mit Lebensmitteln festgestellt und dokumentiert. Insbesondere waren eine Vielzahl an Bedarfsgegenstände mit Lebensmittelkontakt verunreinigt.",
       "resolved": false,
       "first_seen": "2026-11-27T21:13:46+00:00",
-      "last_seen": "2026-12-11T09:14:13+00:00"
+      "last_seen": "2026-12-12T05:51:34+00:00"
     },
     {
       "id": "7622",
@@ -226,7 +226,7 @@
       "summary": "Es wurden in mehreren Betriebsbereichen zum Teil erhebliche Mängel in der Betriebshygiene und im Umgang mit Lebensmitteln festgestellt und dokumentiert. Insbesondere wurden vorrätig gehaltene Saucen in der Unterbaukühlung nicht vor Kontamination geschützt, da direkt oberhalb dieser eine erhebliche, augenscheinliche Schimmelbildung festgestellt wurde. Zudem war im Betrieb keine gute Lebensmittelhygiene gewährleistet. Unter anderem befand sich die Saladette, in der zum Zeitpunkt der Kontrolle Lebensmittel lagerten, in keinem hygienischen Zustand. Die Mängel wurden zwischenzeitlich behoben.",
       "resolved": true,
       "first_seen": "2026-11-27T08:24:11+00:00",
-      "last_seen": "2026-12-11T09:14:13+00:00"
+      "last_seen": "2026-12-12T05:51:34+00:00"
     },
     {
       "id": "7334",
@@ -241,7 +241,7 @@
       "summary": "Es wurde bei dem Lebensmittel „Acma gefüllt mit Käse“ ein Kennzeichnungsmangel festgestellt und dokumentiert. Das Erzeugnis wurde als „Acma gefüllt mit Käse“ bezeichnet, obwohl bei dessen Herstellung anstelle von Käse ein Käseimitat unter Verwendung von Pflanzenfett eingesetzt wurde. Die Bezeichnung „Acma gefüllt mit Käse“ entspricht somit nicht der tatsächlichen Zusammensetzung des Erzeugnisses und ist irreführend.",
       "resolved": false,
       "first_seen": "2026-11-27T08:24:11+00:00",
-      "last_seen": "2026-12-11T09:14:13+00:00"
+      "last_seen": "2026-12-12T05:51:34+00:00"
     },
     {
       "id": "7340",
@@ -256,7 +256,7 @@
       "summary": "Es wurden in verschiedenen Betriebsbereichen wiederholte Mängel in der Betriebshygiene und im Umgang mit Lebensmitteln festgestellt und dokumentiert. Insbesondere waren mehrere Gegenstände mit direktem Lebensmittelkontakt verunreinigt, es lagerten unterschiedliche offene Lebensmittel in unhygienischen Bereichen und leicht verderbliche, kühlungsbedürftige Lebensmittel wurden bei zu hohen Temperaturen in den Verkehr gebracht. Darüber hinaus wurde keine gute Lebensmittelhygiene und keine einwandfreie Handhygiene im Betrieb gewährleistet. Inzwischen wurden die Mängel beseitigt.",
       "resolved": true,
       "first_seen": "2026-11-27T08:24:11+00:00",
-      "last_seen": "2026-12-11T09:14:13+00:00"
+      "last_seen": "2026-12-12T05:51:34+00:00"
     },
     {
       "id": "7625",
@@ -271,11 +271,11 @@
       "summary": "Es wurden in mehreren Betriebsbereichen wiederholte und zum Teil erhebliche Mängel in der Betriebshygiene und im Umgang mit Lebensmitteln festgestellt und dokumentiert. Insbesondere waren Gegenstände und Ausrüstungen, die mit Lebensmitteln in Kontakt kommen (u. a. Sparschäler, Messer und Schüsseln), mit angetrockneten Lebensmittelresten verunreinigt. In zwei Kellerräumen wurde zudem eine Vielzahl von Schadnagerkot gefunden. Insgesamt konnte eine gute Lebensmittelhygiene im Betrieb nicht gewährleistet werden. Zum Zeitpunkt der Nachkontrolle am 27.10.2026 wurde eine deutlich verbesserte Betriebshygiene festgestellt.",
       "resolved": false,
       "first_seen": "2026-11-27T08:24:11+00:00",
-      "last_seen": "2026-12-11T09:14:13+00:00"
+      "last_seen": "2026-12-12T05:51:34+00:00"
     },
     {
       "id": "7586",
-      "url": "https://verbraucherfenster.hessen.de/ernaehrung/sichere-lebensmittel/veroeffentlichung-maengel-lfgb/maengel/mangel/view/7586/sAg5T3E/verbraucherfenster.frontend_display_maengel_controller_display/Mangel?page=2&displayFirst=list_first",
+      "url": "https://verbraucherfenster.hessen.de/ernaehrung/sichere-lebensmittel/veroeffentlichung-maengel-lfgb/maengel/mangel/view/7586/sAg5T3E/verbraucherfenster.frontend_display_maengel_controller_display/Mangel?page=3&displayFirst=list_first",
       "name": "Pizzeria da Bruno",
       "street": "Berger Str. 22",
       "postal_code": "61138",
@@ -286,7 +286,7 @@
       "summary": "Es wurden in mehreren Betriebsbereichen erhebliche Mängel in der Betriebshygiene und im Umgang mit Lebensmitteln festgestellt und dokumentiert. Insbesondere waren zahlreiche Ausrüstungsgegenstände nicht ordnungsgemäß gereinigt. Darüber hinaus wurden vorrätig gehaltene Zutaten in den Kühlungen nicht ausreichend vor Kontaminationen geschützt und nicht zum Verzehr geeignete und somit als unsicher einzustufende Lebensmittel in den Kühlungen bereitgehalten. Im Lagerraum wurden zudem Spuren von Schadnagerkot gefunden. Insgesamt war in dem Betrieb keine gute Lebensmittelhygiene gewährleistet. Zum Zeitpunkt der Nachkontrolle am 21.10.2026 waren die Mängel größtenteils behoben.",
       "resolved": true,
       "first_seen": "2026-11-19T20:32:43+00:00",
-      "last_seen": "2026-12-11T09:14:13+00:00"
+      "last_seen": "2026-12-12T05:51:34+00:00"
     },
     {
       "id": "6879",
@@ -301,7 +301,7 @@
       "summary": "Es wurden in mehreren Betriebsbereichen (u. a. im Verkaufsbereich und in der Küche) zum Teil erhebliche Mängel in der Betriebshygiene und im Umgang mit Lebensmitteln festgestellt und dokumentiert. So war beispielsweise eine mit Torten bestückte Kühlvitrine erheblich verschimmelt und verunreinigt, leicht verderbliche Lebensmittel wurden bei zu hohen Temperaturen aufbewahrt und Zutaten wurden bei der Lagerung nicht vor Kontamination geschützt. Darüber hinaus befand sich eine Unterbaukühlung in einem unhygienischen Zustand und Gegenstände mit Lebensmittelkontakt waren verunreinigt. Die hygienischen Mängel im Bereich der Tortenkühlung waren so gravierend, dass Ihnen das Inverkehrbringen der Torten und die Nutzung dieser Kühlung mit sofortiger Wirkung mündlich untersagt werden musste.",
       "resolved": false,
       "first_seen": "2026-11-12T15:11:03+00:00",
-      "last_seen": "2026-12-11T09:14:13+00:00"
+      "last_seen": "2026-12-12T05:51:34+00:00"
     },
     {
       "id": "6882",
@@ -316,7 +316,7 @@
       "summary": "Es wurden in mehreren Betriebsbereichen (u. a. im Verkaufsbereich, im Lager, in der Backstube, in der Konditorei etc.) wiederholt zum Teil erhebliche hygienische Mängel in der Betriebshygiene und im Umgang mit Lebensmitteln festgestellt und dokumentiert. So waren beispielsweise mehrere Betriebsbereiche wiederholt in einem verunreinigten Zustand, das Kühlhaus in der Backstube war verunreinigt und verschimmelt. Zudem wurden Backzutaten sowie fertige Backwaren bei Lagerung u.a. in verunreinigten Bäckerkisten gelagert. Die Mängel wurden umgehend beseitigt.",
       "resolved": true,
       "first_seen": "2026-11-12T15:11:03+00:00",
-      "last_seen": "2026-12-11T09:14:13+00:00"
+      "last_seen": "2026-12-12T05:51:34+00:00"
     },
     {
       "id": "6852",
@@ -331,11 +331,11 @@
       "summary": "Es wurden in der Betriebsstätte erhebliche Mängel im Umgang mit Lebensmitteln festgestellt und dokumentiert. Insbesondere war zum Kontrollzeitpunkt an sämtlichen Handwaschbecken in der Betriebsstätte keine Warmwasserversorgung vorhanden. Aufgrund dieser Feststellung wurde mit sofortiger Wirkung das Herstellen, Behandeln und Inverkehrbringen von offenen Lebensmitteln in dieser Betriebsstätte untersagt. Inzwischen wurden die Mängel vollständig behoben.",
       "resolved": true,
       "first_seen": "2026-11-10T19:43:05+00:00",
-      "last_seen": "2026-12-11T09:14:13+00:00"
+      "last_seen": "2026-12-12T05:51:34+00:00"
     },
     {
       "id": "6855",
-      "url": "https://verbraucherfenster.hessen.de/ernaehrung/sichere-lebensmittel/veroeffentlichung-maengel-lfgb/maengel/mangel/view/6855/sAg5T3E/verbraucherfenster.frontend_display_maengel_controller_display/Mangel?page=25&displayFirst=list_first",
+      "url": "https://verbraucherfenster.hessen.de/ernaehrung/sichere-lebensmittel/veroeffentlichung-maengel-lfgb/maengel/mangel/view/6855/sAg5T3E/verbraucherfenster.frontend_display_maengel_controller_display/Mangel?page=59&displayFirst=list_first",
       "name": "Lus's Burger",
       "street": "Langstraße 59 - 61",
       "postal_code": "63450",
@@ -346,22 +346,7 @@
       "summary": "Es wurden in der Betriebsstätte und zum Teil erhebliche Mängel in der Betriebshygiene und im Umgang mit Lebensmitteln festgestellt und dokumentiert. Insbesondere waren im Thekenbereich mehrere Gegenstände und Ausrüstungen, mit denen Lebensmittel in Berührung kommen, nicht ordnungsgemäß gereinigt. Zudem war u. a. die Unterbaukühlung im Thekenbereich in einem äußerst unhygienischen Zustand.",
       "resolved": false,
       "first_seen": "2026-11-10T19:43:05+00:00",
-      "last_seen": "2026-12-11T09:14:13+00:00"
-    },
-    {
-      "id": "6970",
-      "url": "https://verbraucherfenster.hessen.de/ernaehrung/sichere-lebensmittel/veroeffentlichung-maengel-lfgb/maengel/mangel/view/6970/sAg5T3E/verbraucherfenster.frontend_display_maengel_controller_display/Mangel?page=21&displayFirst=list_first",
-      "name": "Lidl Vertriebs GmbH & Co.KG, Lidl",
-      "street": "Kurt-Schumacher-Platz 7",
-      "postal_code": "63452",
-      "city": "Hanau",
-      "authority": "Main-Kinzig-Kreis",
-      "detected_date": "",
-      "published_date": "",
-      "summary": "Die Mängel sind mittlerweile behoben. In der Bake-Off-Abteilung wurde an diversen Stellen Schadnagerkot vorgefunden.",
-      "resolved": true,
-      "first_seen": "2026-11-10T19:43:05+00:00",
-      "last_seen": "2026-12-11T09:14:13+00:00"
+      "last_seen": "2026-12-12T05:51:34+00:00"
     },
     {
       "id": "7242",
@@ -376,7 +361,7 @@
       "summary": "Die Mängel sind mittlerweile behoben. Es wurden in mehreren Betriebsbereichen zum Teil erhebliche Mängel in der Betriebshygiene und im Umgang mit Lebensmitteln festgestellt und dokumentiert. Insbesondere wurde Geflügelfleisch bei einer Temperatur aufbewahrt, die einer Gesundheitsgefährdung Vorschub leisten konnte. Des Weiteren war an mehreren Stellen keine gute Lebensmittelhygiene gewährleitstet. So war die Mikrowelle im Innenraum nicht unerheblich mit Fettanhaftungen verunreinigt. Und unter anderem war das Heizgestänge einer Fritteuse nicht unerheblich mit Fettanhaftungen verunreinigt. Inzwischen wurden die Mängel vollständig behoben.",
       "resolved": true,
       "first_seen": "2026-11-10T07:14:09+00:00",
-      "last_seen": "2026-12-11T09:14:13+00:00"
+      "last_seen": "2026-12-12T05:51:34+00:00"
     },
     {
       "id": "7502",
@@ -391,7 +376,7 @@
       "summary": "Es wurden in der Küche und in der Spülküche bzw. im Vorbereitungsraum wiederholte und zum Teil erhebliche Mängel in der Betriebshygiene und beim Umgang mit Lebensmitteln festgestellt und dokumentiert. Insbesondere waren mehrere Gegenstände und Ausrüstungen, die direkten Lebensmittelkontakt haben, wie beispielsweise GN-Behälter, Töpfe und Siebe, nicht ordnungsgemäß gereinigt. Zudem wurde Räucherlachs in Scheiben nach Ablauf des Verbrauchsdatums und somit als unsicher einzustufendes Lebensmittel in einem Kühlschrank vorgefunden. Darüber hinaus wurden Lebensmittel in verunreinigten Bereichen gelagert. Insgesamt wurde keine gute Lebensmittelhygiene gewährleistet. Zum Zeitpunkt der Nachkontrolle am 11.09.2026 wurde eine deutlich verbesserte Betriebshygiene festgestellt.",
       "resolved": false,
       "first_seen": "2026-11-06T19:23:02+00:00",
-      "last_seen": "2026-12-11T09:14:13+00:00"
+      "last_seen": "2026-12-12T05:51:34+00:00"
     },
     {
       "id": "7170",
@@ -406,7 +391,7 @@
       "summary": "Es wurden in mehreren Betriebsbereichen (u. a. im Verkaufsbereich und in der Küche) wiederholt und zum Teil erhebliche Mängel in der Betriebshygiene und im Umgang mit Lebensmitteln festgestellt und dokumentiert. Zugleich befand sich die unhygienische Tortenkühlung trotz bestehender Untersagung vom 12.05.2026 in Benutzung. Sämtliche bereits in der Kontrolle am 12.05.2026 vorgefundenen Mängel wurden erneut festgestellt. So war u. a. eine mit Torten bestückte Kühlvitrine erheblich verschimmelt und verunreinigt, leicht verderbliche Lebensmittel wurden bei zu hohen Temperaturen aufbewahrt und Zutaten wurden bei der Lagerung nicht vor Kontamination geschützt. Darüber hinaus befand sich eine Unterbaukühlung in einem unhygienischen Zustand und Gegenstände mit Lebensmittelkontakt waren verunreinigt. Die Mängel wurden behoben.",
       "resolved": true,
       "first_seen": "2026-10-24T04:34:08+00:00",
-      "last_seen": "2026-12-11T09:14:13+00:00"
+      "last_seen": "2026-12-12T05:51:34+00:00"
     },
     {
       "id": "7167",
@@ -421,37 +406,7 @@
       "summary": "Es wurden wiederholt Mängel in der Betriebshygiene und im Umgang mit Lebensmitteln festgestellt und dokumentiert. So war durch diverse Verschmutzungen keine gute Lebensmittelhygiene gewährleistet, verschiedene Kühlbereich für Lebensmittel verunreinigt bzw. in keinem einwandfreien Zustand gehalten (z.B. löste sich eine nicht entfernte Transportfolie ab), Gegenstände mit Lebensmittelkontakt waren verunreinigt und Lebensmittel wurden bei der Lagerung nicht vor Kontamination geschützt. Zugleich wurden in der Küche Umfeldproben zur Untersuchung auf das Vorkommen von Listerien an unterschiedlichen Stellen entnommen. Im Rahmen der mikrobiologischen Untersuchung wurden seitens des Hessischen Landeslabors (LHL) an zwei Stellen ohne direkten Lebensmittelkontakt (Spülbecken und Doppelkühlschrank innen) Listeria monocytogenes nachgewiesen.",
       "resolved": false,
       "first_seen": "2026-10-20T17:02:41+00:00",
-      "last_seen": "2026-12-11T09:14:13+00:00"
-    },
-    {
-      "id": "7352",
-      "url": "https://verbraucherfenster.hessen.de/ernaehrung/sichere-lebensmittel/veroeffentlichung-maengel-lfgb/maengel/mangel/view/7352/sAg5T3E/verbraucherfenster.frontend_display_maengel_controller_display/Mangel?page=9&displayFirst=list_first",
-      "name": "Meena Bazar",
-      "street": "Langstr. 46 – 48",
-      "postal_code": "63450",
-      "city": "Hanau",
-      "authority": "Main-Kinzig-Kreis",
-      "detected_date": "",
-      "published_date": "",
-      "summary": "Es wurden in mehreren Betriebsbereichen wiederholte und zum Teil erhebliche Mängel in der Betriebshygiene und im Umgang mit Lebensmitteln festgestellt und dokumentiert. Insbesondere wurde nicht zum Verzehr geeignetes Obst und Gemüse in den Verkehr gebracht, Gegenstände mit direktem Lebensmittelkontakt waren verunreinigt und es wurde keine ordnungsgemäße Handhygiene gewährleistet. Zudem wurden erneut vorverpackte Lebensmittel ohne Kennzeichnung vorgefunden.",
-      "resolved": false,
-      "first_seen": "2026-10-20T11:33:29+00:00",
-      "last_seen": "2026-12-11T09:14:13+00:00"
-    },
-    {
-      "id": "7349",
-      "url": "https://verbraucherfenster.hessen.de/ernaehrung/sichere-lebensmittel/veroeffentlichung-maengel-lfgb/maengel/mangel/view/7349/sAg5T3E/verbraucherfenster.frontend_display_maengel_controller_display/Mangel?page=9&displayFirst=list_first",
-      "name": "Indian Village",
-      "street": "Friedhofstr. 26",
-      "postal_code": "61137",
-      "city": "Schöneck",
-      "authority": "Main-Kinzig-Kreis",
-      "detected_date": "",
-      "published_date": "",
-      "summary": "Es wurden in mehreren Betriebsbereichen zum Teil erhebliche Mängel in der Betriebshygiene und im Umgang mit Lebensmitteln festgestellt und dokumentiert. Insbesondere wurden zum Zeitpunkt der Kontrolle in den Lagerräumen im Keller Schadnagerspuren, augenscheinlich angefressene Lebensmittelpackungen, eine tote und eine lebende Maus vorgefunden. In der Zwischenzeit wurden die Mängel teilweise behoben.",
-      "resolved": true,
-      "first_seen": "2026-10-20T11:33:29+00:00",
-      "last_seen": "2026-12-11T09:14:13+00:00"
+      "last_seen": "2026-12-12T05:51:34+00:00"
     },
     {
       "id": "7426",
@@ -466,7 +421,7 @@
       "summary": "Es wurden in mehreren Betriebsbereichen wiederholte Mängel in der Betriebshygiene und im Umgang mit Lebensmitteln festgestellt und dokumentiert. Insbesondere waren Gegenstände und Ausrüstungen, die mit Lebensmitteln in Berührung kommen (u. a. ein Spatel und ein Schneidebrett), nicht ordnungsgemäß gereinigt. Zudem wurden Lebensmittel in verunreinigten Bereichen gelagert. Insgesamt wurde somit keine gute Lebensmittelhygiene gewährleistet. Die Mängel wurden zwischenzeitlich behoben.",
       "resolved": true,
       "first_seen": "2026-10-14T11:49:45+00:00",
-      "last_seen": "2026-12-11T09:14:13+00:00"
+      "last_seen": "2026-12-12T05:51:34+00:00"
     },
     {
       "id": "7331",
@@ -481,11 +436,11 @@
       "summary": "Es wurden in mehreren Betriebsbereichen wiederholte und zum Teil erhebliche Mängel in der Betriebshygiene sowie im Umgang mit Lebensmitteln festgestellt und dokumentiert. Insbesondere waren einige Gegenstände und Ausrüstungen, die mit Lebensmitteln in Berührung kommen (z. B. Teigausroller, Gemüsehobel), nicht ordnungsgemäß gereinigt und wiesen starke Verschmutzungen auf. Die Mängel wurden zwischenzeitlich behoben.",
       "resolved": true,
       "first_seen": "2026-10-13T14:09:10+00:00",
-      "last_seen": "2026-12-11T09:14:13+00:00"
+      "last_seen": "2026-12-12T05:51:34+00:00"
     },
     {
       "id": "6890",
-      "url": "https://verbraucherfenster.hessen.de/ernaehrung/sichere-lebensmittel/veroeffentlichung-maengel-lfgb/maengel/mangel/view/6890/sAg5T3E/verbraucherfenster.frontend_display_maengel_controller_display/Mangel?page=24&displayFirst=list_first",
+      "url": "https://verbraucherfenster.hessen.de/ernaehrung/sichere-lebensmittel/veroeffentlichung-maengel-lfgb/maengel/mangel/view/6890/sAg5T3E/verbraucherfenster.frontend_display_maengel_controller_display/Mangel?page=25&displayFirst=list_first",
       "name": "Pizzeria La Volpe",
       "street": "Frankfurter Str. 17",
       "postal_code": "61137",
@@ -496,56 +451,11 @@
       "summary": "In mehreren Betriebsbereichen wurden wiederholte zum Teil erhebliche Mängel in der Betriebshygiene festgestellt. Bei der Nachkontrolle am 07.05.2026 wurde bereits eine verbesserte Betriebshygiene festgestellt. Die Mängel waren jedoch noch nicht vollständig behoben.",
       "resolved": true,
       "first_seen": "2026-10-07T05:56:26+00:00",
-      "last_seen": "2026-12-11T09:14:13+00:00"
-    },
-    {
-      "id": "7337",
-      "url": "https://verbraucherfenster.hessen.de/ernaehrung/sichere-lebensmittel/veroeffentlichung-maengel-lfgb/maengel/mangel/view/7337/sAg5T3E/verbraucherfenster.frontend_display_maengel_controller_display/Mangel?page=9&displayFirst=list_first",
-      "name": "Munchies Forum",
-      "street": "Sternstr. 4",
-      "postal_code": "63450",
-      "city": "Hanau",
-      "authority": "Main-Kinzig-Kreis",
-      "detected_date": "",
-      "published_date": "",
-      "summary": "Es wurden in mehreren Betriebsbereichen zum Teil erhebliche Mängel in der Betriebshygiene und im Umgang mit Lebensmitteln festgestellt und dokumentiert. Insbesondere wurden im Thekenbereich offene Lebensmittel in der verunreinigten Theke gelagert. Ebenso waren einige Gegenstände und Ausrüstungen, mit denen Lebensmittel in Berührung kommen, nicht ausreichend gereinigt. Zum Zeitpunkt der Nachkontrolle am 25.08.2026 waren die Mängel behoben.",
-      "resolved": true,
-      "first_seen": "2026-10-07T05:56:26+00:00",
-      "last_seen": "2026-12-11T09:14:13+00:00"
-    },
-    {
-      "id": "7136",
-      "url": "https://verbraucherfenster.hessen.de/ernaehrung/sichere-lebensmittel/veroeffentlichung-maengel-lfgb/maengel/mangel/view/7136/sAg5T3E/verbraucherfenster.frontend_display_maengel_controller_display/Mangel?page=16&displayFirst=list_first",
-      "name": "Maintaler Supermarkt",
-      "street": "Kennedystr. 50-52",
-      "postal_code": "63477",
-      "city": "Maintal",
-      "authority": "Main-Kinzig-Kreis",
-      "detected_date": "",
-      "published_date": "",
-      "summary": "Im Kühlraum sowie in einem Nebengebäude wurden erhebliche Mängel hinsichtlich der Betriebshygiene und des Umgangs mit Lebensmitteln festgestellt und dokumentiert. So wurden beispielsweise in einem Nebengebäude Kalbsfüße unter unhygienischen Bedingungen auf einer am Boden liegenden Unterlage abgeflammt. Die Mängel wurden inzwischen behoben.",
-      "resolved": true,
-      "first_seen": "2026-10-01T05:50:46+00:00",
-      "last_seen": "2026-12-11T09:14:13+00:00"
-    },
-    {
-      "id": "7343",
-      "url": "https://verbraucherfenster.hessen.de/ernaehrung/sichere-lebensmittel/veroeffentlichung-maengel-lfgb/maengel/mangel/view/7343/sAg5T3E/verbraucherfenster.frontend_display_maengel_controller_display/Mangel?page=9&displayFirst=list_first",
-      "name": "Bäckerei Konditorei Biebrich, Bäckerei Biebrich GbR",
-      "street": "Dorfstraße 31",
-      "postal_code": "63589",
-      "city": "Linsengericht",
-      "authority": "Main-Kinzig-Kreis",
-      "detected_date": "",
-      "published_date": "",
-      "summary": "Es wurden in verschiedenen Betriebsbereichen wiederholte Mängel in der Betriebshygiene und im Umgang mit Lebensmitteln festgestellt und dokumentiert. Insbesondere war wiederholt die Thekenkühlung unter dem Einlegeboden nicht unerheblich mit augenscheinlicher Schimmelbildung verschmutzt. Zum Zeitpunkt der Kontrolle lagerten in der Kühltheke offene, leicht verderbliche Lebensmittel. Inzwischen wurden die Mängel teilweise behoben.",
-      "resolved": true,
-      "first_seen": "2026-10-01T05:50:46+00:00",
-      "last_seen": "2026-12-11T09:14:13+00:00"
+      "last_seen": "2026-12-12T05:51:34+00:00"
     },
     {
       "id": "6945",
-      "url": "https://verbraucherfenster.hessen.de/ernaehrung/sichere-lebensmittel/veroeffentlichung-maengel-lfgb/maengel/mangel/view/6945/sAg5T3E/verbraucherfenster.frontend_display_maengel_controller_display/Mangel?page=22&displayFirst=list_first",
+      "url": "https://verbraucherfenster.hessen.de/ernaehrung/sichere-lebensmittel/veroeffentlichung-maengel-lfgb/maengel/mangel/view/6945/sAg5T3E/verbraucherfenster.frontend_display_maengel_controller_display/Mangel?page=23&displayFirst=list_first",
       "name": "Heidis Frühstücks & Partyservice, Imbisswagen HU-Hs-67",
       "street": "Günderoderstr. 16",
       "postal_code": "63456",
@@ -556,7 +466,7 @@
       "summary": "Die Hygienemängel sind behoben.",
       "resolved": true,
       "first_seen": "2026-09-30T05:32:31+00:00",
-      "last_seen": "2026-12-11T09:14:13+00:00"
+      "last_seen": "2026-12-12T05:51:34+00:00"
     },
     {
       "id": "7066",
@@ -571,7 +481,7 @@
       "summary": "Es wurden in mehreren Betriebsbereichen wiederholte und zum Teil erhebliche Mängel in der Betriebshygiene und im Umgang mit Lebensmitteln festgestellt und dokumentiert. Insbesondere waren im Kühlhaus, das augenscheinlich mit Schimmel verunreinigt war, vorrätig gehaltene Zutaten und Rohstoffe nicht vor Kontamination geschützt. Zudem waren Gegenstände und Ausrüstungen, mit denen Lebensmittel in Berührung kommen, wiederholt nicht ordnungsgemäß gereinigt. Die Mängel wurden inzwischen behoben.",
       "resolved": true,
       "first_seen": "2026-09-16T00:31:54+00:00",
-      "last_seen": "2026-12-11T09:14:13+00:00"
+      "last_seen": "2026-12-12T05:51:34+00:00"
     },
     {
       "id": "7236",
@@ -586,7 +496,7 @@
       "summary": "Es wurden in mehreren Betriebsbereichen zum Teil erhebliche Mängel in der Betriebshygiene und im Umgang mit Lebensmitteln festgestellt und dokumentiert. Insbesondere wurden in den Betriebsräumen unter unhygienischen Bedingungen, in Vakuumbeuteln angelieferte Fleischteile zu Hamburgern verarbeitet. Bei der Nachkontrolle am 21.07.2026 wurde eine deutlich verbesserte Betriebshygiene festgestellt.",
       "resolved": false,
       "first_seen": "2026-09-13T18:26:54+00:00",
-      "last_seen": "2026-12-11T09:14:13+00:00"
+      "last_seen": "2026-12-12T05:51:34+00:00"
     },
     {
       "id": "7239",
@@ -601,7 +511,7 @@
       "summary": "Es wurden in mehreren Betriebsbereichen zum Teil erhebliche Mängel in der Betriebshygiene und im Umgang mit Lebensmitteln festgestellt und dokumentiert. Insbesondere wurde bei kühlungsbedürftiger Ware die notwendige Temperatur nicht eingehalten. Die Mängel waren bei der Nachkontrolle am 23.07.2026 behoben.",
       "resolved": true,
       "first_seen": "2026-09-13T18:26:54+00:00",
-      "last_seen": "2026-12-11T09:14:13+00:00"
+      "last_seen": "2026-12-12T05:51:34+00:00"
     },
     {
       "id": "6932",
@@ -616,7 +526,7 @@
       "summary": "Es wurden im Thekenbereich wiederholte und zum Teil erhebliche Mängel im Umgang mit Lebensmitteln festgestellt und dokumentiert. Insbesondere wurden die erforderlichen Temperaturen für in der Kühltheke bereitgehaltenen Lebensmittel nicht eingehalten. Inzwischen sind die Mängel vollständig behoben.",
       "resolved": true,
       "first_seen": "2026-08-29T18:20:30+00:00",
-      "last_seen": "2026-12-11T09:14:13+00:00"
+      "last_seen": "2026-12-12T05:51:34+00:00"
     },
     {
       "id": "7087",
@@ -631,7 +541,7 @@
       "summary": "Es wurden im Thekenbereich wiederholte und zum Teil erhebliche Mängel im Umgang mit Lebensmitteln festgestellt und dokumentiert. Insbesondere wurden die erforderlichen Temperaturen für in der Kühltheke bereitgehaltene Lebensmittel nicht eingehalten. Zum Zeitpunkt der Nachkontrolle am 15.07.2026 waren die Mängel behoben.",
       "resolved": true,
       "first_seen": "2026-08-11T00:00:00+00:00",
-      "last_seen": "2026-12-11T09:14:13+00:00"
+      "last_seen": "2026-12-12T05:51:34+00:00"
     }
   ]
 }
